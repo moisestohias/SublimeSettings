@@ -1,0 +1,17 @@
+// Documentation at https://www.sublimetext.com/docs/color_schemes.html
+{
+  "variables":
+  {
+  },
+  "globals":
+  {
+  },
+  "rules":
+  [
+    { "scope": "markup.priority.critical.markdown", "foreground": "#ff4d4f", "font_style": "glow" },
+    { "scope": "markup.priority.high.markdown",     "foreground": "#ffa94d", "font_style": "glow" },
+    { "scope": "markup.priority.today.markdown",    "foreground": "#9d7dff", "font_style": "glow" },
+    { "scope": "markup.priority.normal.markdown",    "foreground": "#5d8d2f", "font_style": "glow" },
+    { "scope": "markup.priority.low.markdown",      "foreground": "#4dd0e1", "font_style": "glow" }
+  ]
+}

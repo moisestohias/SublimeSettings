@@ -1,0 +1,196 @@
+[
+    {
+        "keys": ["ctrl+shift+alt+enter"],
+        "command": "llm_query",
+        "context": [
+            { "key": "selection_empty", "operator": "equal", "operand": false }
+        ]
+    },    
+    // {
+    //     "keys": ["ctrl+alt+enter"],
+    //     "command": "llm_tts",
+    //     "context": [
+    //         { "key": "selection_empty", "operator": "equal", "operand": false }
+    //     ]
+    // },
+    {
+        "keys": ["shift+enter"],
+        "command": "citer_show_citation_info",
+        "context": [
+            { "key": "selector", "operator": "equal", "operand": "text.html.markdown" }
+        ]
+    },
+
+    { "keys": ["ctrl+alt+g"], "command": "insert_date" },
+    { "keys": ["ctrl+alt+c"], "command": "cancel_build" },
+    {"keys": ["alt+shift+c"], "command": "cancel_build"},
+
+    { "keys": ["ctrl+alt+a"], "command": "alignment" },
+
+    {"keys": ["ctrl+shift+o"],"command":"prompt_open_folder"},
+    {"keys": ["ctrl+shift+c"],"command": "title_case" },
+    {"keys": ["ctrl+u"],"command": "upper_case" },
+    {"keys": ["ctrl+alt+z"],"command": "prompt_select_workspace" },
+
+    // Toggle Veiews
+    {"keys": ["alt+d"],"command": "toggle_tabs", },
+    {"keys": ["alt+x"],"command": "toggle_status_bar" },
+    {"keys": ["alt+z"],"command": "toggle_side_bar" },
+    {"keys": ["alt+n"], "command": "toggle_setting", "args": {"setting": "line_numbers"} },
+    {"keys": ["alt+m"],"command": "toggle_minimap" },
+
+    // I am sorry ST
+    { "keys": ["ctrl+q"], "command": "close" },
+    { "keys": ["ctrl+w"], "command": "delete_word", "args": { "forward": false } },
+
+    // Vimming: 
+    // Using LKJH
+    { "keys": ["alt+k"], "command": "move", "args": {"by": "lines", "forward": false} },
+    { "keys": ["alt+j"], "command": "move", "args": {"by": "lines", "forward": true} },
+    { "keys": ["alt+h"], "command": "move", "args": {"by": "characters", "forward": false} },
+    { "keys": ["alt+l"], "command": "move", "args": {"by": "characters", "forward": true} },
+    // Word
+    { "keys": ["alt+e"], "command": "move", "args": {"by": "words", "forward": true} },
+    { "keys": ["alt+b"], "command": "move", "args": {"by": "words", "forward": false} },
+    // End/Beginning of the line
+    { "keys": ["alt+0"], "command": "move_to", "args": {"to": "bol", "extend": false} },
+    // { "keys": ["alt+4"], "command": "move_to", "args": {"to": "eol", "extend": false} },
+
+    // move one word forward/backword with h/l
+    { "keys": ["ctrl+alt+h"], "command": "move", "args": {"by": "words", "forward": false} },
+    { "keys": ["ctrl+alt+l"], "command": "move", "args": {"by": "word_ends", "forward": true} },
+    // select page up/down with k/j
+    { "keys": ["ctrl+alt+shift+k"], "command": "move", "args": {"by": "pages", "forward": false, "extend": true} },
+    { "keys": ["ctrl+alt+shift+j"], "command": "move", "args": {"by": "pages", "forward": true, "extend": true} },
+    // Move to Beggining/End of the line with h/l
+    { "keys": ["alt+shift+h"], "command": "move_to", "args": {"to": "bol", "extend": false} },
+    { "keys": ["alt+shift+l"], "command": "move_to", "args": {"to": "eol", "extend": false} },
+    // Select to Beggining/End of the line with h/l
+    { "keys": ["ctrl+alt+shift+h"], "command": "move_to", "args": {"to": "bol", "extend": true} },
+    { "keys": ["ctrl+alt+shift+l"], "command": "move_to", "args": {"to": "eol", "extend": true} },
+    // Move Beggining/End of the line using arrow keys
+    { "keys": ["ctrl+alt+left"], "command": "move_to", "args": {"to": "bol", "extend": false} },
+    { "keys": ["ctrl+alt+right"], "command": "move_to", "args": {"to": "eol", "extend": false} },
+    // Select to Beggining/End of the line using arrow keys
+    { "keys": ["ctrl+alt+shift+right"], "command": "move_to", "args": {"to": "eol", "extend": true} },
+    { "keys": ["ctrl+alt+shift+left"], "command": "move_to", "args": {"to": "bol", "extend": true} },
+    // PageUp/PageDown with k/j
+    { "keys": ["alt+shift+j"], "command": "move", "args": {"by": "pages", "forward": true} },
+    { "keys": ["alt+shift+k"], "command": "move", "args": {"by": "pages", "forward": false} },
+    // PageUp/PageDown with up/down
+    { "keys": ["alt+down"], "command": "move", "args": {"by": "pages", "forward": true} },
+    { "keys": ["alt+up"], "command": "move", "args": {"by": "pages", "forward": false} },
+    // Select to Beggining/END of the file using arrow keys
+    { "keys": ["ctrl+alt+shift+up"], "command": "move_to", "args": {"to": "bof", "extend": true} },
+    { "keys": ["ctrl+alt+shift+down"], "command": "move_to", "args": {"to": "eof", "extend": true} },
+    // Beggining/END of the file using arrow keys
+    { "keys": ["alt+shift+down"], "command": "move_to", "args": {"to": "eof", "extend": false} },
+    { "keys": ["alt+shift+up"], "command": "move_to", "args": {"to": "bof", "extend": false} },
+    // Beggining/END of the file with KJ
+    { "keys": ["ctrl+alt+k"], "command": "move_to", "args": {"to": "bof", "extend": false} },
+    { "keys": ["ctrl+alt+j"], "command": "move_to", "args": {"to": "eof", "extend": false} },
+    // Swap Lines using arrow keys
+    { "keys": ["ctrl+shift+down"], "command": "swap_line_down" },
+    { "keys": ["ctrl+shift+up"], "command": "swap_line_up" },
+    // Swap Lines with k/j
+    { "keys": ["super+alt+j"], "command": "swap_line_down" },
+    { "keys": ["super+alt+k"], "command": "swap_line_up" },
+    // Select Multiple Lines using arrow keys
+    { "keys": ["ctrl+alt+up"], "command": "select_lines", "args": {"forward": false} },
+    { "keys": ["ctrl+alt+down"], "command": "select_lines", "args": {"forward": true} },
+    // Select Multiple Lines with k/j
+    { "keys": ["super+k"], "command": "select_lines", "args": {"forward": false} },
+    { "keys": ["super+j"], "command": "select_lines", "args": {"forward": true} },
+
+
+    // Using LKJH in overlay menus
+    { "keys": ["alt+k"], "command": "move", "args": {"by": "lines", "forward": false} , "context":
+        [
+            { "key": "auto_complete_visible", "operator": "equal", "operand": true }
+
+        ]
+    },
+    { "keys": ["alt+j"], "command": "move", "args": {"by": "lines", "forward": true} , "context":
+        [
+            { "key": "auto_complete_visible", "operator": "equal", "operand": true }
+
+        ]
+    },
+
+    // For the diff plugin
+    // {"keys": ["alt+shift+d"], "command": "diff_view"},
+    // Open a terminal tab at current file directory
+    // {
+    //     "keys": ["alt+enter"],
+    //     "command": "terminus_open",
+    //     "args": {"cwd": "${file_path:${folder}}"}
+    // },
+
+    // {
+    //     "keys": ["alt+enter"],
+    //     "command": "run_macro_file",
+    //     "args": {
+    //         "file": "Packages/User/macros/Curly-Braces.sublime-macro"
+    //     }
+    // },
+
+    // Emmet: Wrap with Abbreviation
+    // {
+    //     "keys": ["shift+ctrl+g"],
+    //     "keys": ["alt+w"],
+    //     "command": "emmet_wrap_with_abbreviation",
+    //     "context": [{"key": "setting.is_widget",  "operand": false }]
+    // },
+
+    { "keys": ["alt+shift+f"], "command": "link_snip" },
+
+    {
+        "keys": ["alt"],
+        "command": "math_hover_alt_down",
+        "context": [{"key": "setting.math_hover_enabled", "operator": "equal", "operand": true}]
+    },
+    {
+        "keys": ["ctrl"],
+        "command": "math_hover_ctrl_down",
+        "context": [{"key": "setting.math_hover_enabled", "operator": "equal", "operand": true}]
+    },
+    {
+        "keys": ["alt+enter"],
+        "command": "wiki_link_navigate_at_cursor",
+        "context": [
+            {"key": "selector", "operator": "equal", "operand": "text"}
+        ]
+    },
+
+    // ManimGL (3b1b workflow)
+    {
+        "keys": ["alt+shift+r"],
+        "command": "manim_run_scene",
+        "context": [{"key": "selector", "operator": "equal", "operand": "source.python"}]
+    },
+    {
+        "keys": ["alt+r"],
+        "command": "manim_checkpoint_paste",
+        "context": [{"key": "selector", "operator": "equal", "operand": "source.python"}]
+    },
+    {
+        "keys": ["ctrl+alt+r"],
+        "command": "manim_recorded_checkpoint_paste",
+        "context": [{"key": "selector", "operator": "equal", "operand": "source.python"}]
+    },
+    {
+        "keys": ["ctrl+shift+alt+r"],
+        "command": "manim_skipped_checkpoint_paste",
+        "context": [{"key": "selector", "operator": "equal", "operand": "source.python"}]
+    },
+    {
+        "keys": ["alt+shift+e"],
+        "command": "manim_exit",
+        "context": [{"key": "selector", "operator": "equal", "operand": "source.python"}]
+    },
+    {
+        "keys": ["alt+shift+w"],
+        "command": "manim_render",
+        "context": [{"key": "selector", "operator": "equal", "operand": "source.python"}]
+    }
+]

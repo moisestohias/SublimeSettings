@@ -1,0 +1,30 @@
+[
+    {
+        "caption": "ManimRunScene: Run highlighted manim scene",
+        "command": "manim_run_scene"
+    },
+    {
+        "caption": "ManimCheckpointPaste: Copy selection, run `checkpoint_paste` in terminal",
+        "command": "manim_checkpoint_paste"
+    },
+    {
+        "caption": "ManimRecordedCheckpointPaste: Copy selection, run `checkpoint_paste(record=True)` in terminal",
+        "command": "manim_recorded_checkpoint_paste"
+    },
+    {
+        "caption": "ManimSkippedCheckpointPaste: Copy selection, run `checkpoint_paste(skip=True)` in terminal",
+        "command": "manim_skipped_checkpoint_paste"
+    },
+    {
+        "caption": "ManimReload: Reload running manim scene at cursor line",
+        "command": "manim_reload"
+    },
+    {
+        "caption": "ManimExit: Exit manim scene",
+        "command": "manim_exit"
+    },
+    {
+        "caption": "ManimRender: Stage the rendering command in the terminal",
+        "command": "manim_render"
+    }
+]

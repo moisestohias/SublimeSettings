@@ -1,0 +1,15 @@
+# Secrets (SublimeSettings repo is public)
+ChatGPT.sublime-settings
+
+# Caches & generated files
+__pycache__/
+*.pyc
+Package Control.user-ca-bundle
+/Terminus.hidden-color-scheme
+
+# Backups & personal runtime databases
+BKP/
+*.tar.gz
+*.chback
+OmniQuiz/
+SublimeAnnotate/

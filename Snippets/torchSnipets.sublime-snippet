@@ -1,0 +1,9 @@
+<snippet>
+  <content><![CDATA[
+import torch
+import torch.nn as nn
+import torch.nn.functional as F
+]]></content>
+  <tabTrigger>timport</tabTrigger>
+  <scope>source.python</scope>
+</snippet>

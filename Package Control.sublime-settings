@@ -1,0 +1,27 @@
+{
+	"bootstrapped": true,
+	"in_process_packages":
+	[
+	],
+	"installed_packages":
+	[
+		"Alignment",
+		"BracketHighlighter",
+		"Catppuccin color schemes",
+		"Citer",
+		"Emmet",
+		"Flexoki Color Scheme",
+		"gruvbox",
+		"Package Control",
+		"PackageResourceViewer",
+		"rainbow_csv",
+		"SideBarEnhancements",
+		"Terminus",
+	],
+	"channels":
+	[
+		"https://packagecontrol.github.io/channel/channel_v4.json",
+		"https://packagecontrol.io/channel_v3.json"
+	],
+	"debug": true,
+}

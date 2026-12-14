@@ -1,0 +1,7 @@
+{
+    "cmd": ["/home/moises/Documents/Code/SciEnv/.venv/bin/python", "-u", "$file"],
+    // "cmd": ["/home/moises/Documents/Code/DL/RAG/.venv/bin/python", "-u", "$file"],
+    "file_regex": "^[ ]*File \"(...*?)\", line ([0-9]*)",
+    "selector": "source.python",
+    "env": {"PYTHONIOENCODING": "utf-8"}
+}
